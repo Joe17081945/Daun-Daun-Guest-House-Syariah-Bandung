@@ -1,0 +1,6 @@
+{
+  "name": "Daun Daun Guest House Syariah Bandung",
+  "description": "Website resmi Daun Daun Guest House Syariah Bandung, akomodasi premium, asri, dan syariah di kota Bandung. Nikmati penginapan dengan konsep modern syariah, nyaman, dan tenang.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
